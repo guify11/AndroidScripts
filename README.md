@@ -72,11 +72,11 @@ Easy way to convert Unix time (milliseconds) to UTC time.
 
 Commands:
 ```
-~$ ./todate [milliseconds]
+~$ ./tomdate [milliseconds]
 ```
 Example:
 ```
-~$ ./todate 1476676336400
+~$ ./tomdate 1476676336400
 ```
 ### 7. tohex
 Easy way to convert decimal number to hexadecimal. I usually use to convert alpha to hex.
